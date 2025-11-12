@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بورتفوليو مصمم جرافيك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">مصمم<span>.</span></a>
+            <nav class="nav-desktop">
+                <a href="#home">الرئيسية</a>
+                <a href="#full-portfolio">معرض الأعمال</a>
+                <a href="#about">عني</a>
+                <a href="#contact">اتصل بنا</a>
+            </nav>
+            <button id="mobile-menu-button" class="mobile-menu-button" aria-label="فتح القائمة">
+                <svg id="hamburger-icon" class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <svg id="close-icon" class="icon hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="nav-mobile hidden">
+            <a href="#home">الرئيسية</a>
+            <a href="#full-portfolio">معرض الأعمال</a>
+            <a href="#about">عني</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>رؤية إبداعية<span class="highlight">تصميم بكسل مثالي</span></h1>
+                <p>أنا تنزيل يوسف مصممة جرافيك  وادارة مواقع التواصل الاجتماعي شغوفة متخصصة في بناء الهويات التجارية، واجهات المستخدم، والرسوم التوضيحية. لنصنع شيئًا مذهلاً معًا.</p>
+                <a href="#featured-work" class="btn btn-primary">شاهد أعمالي</a>
+            </div>
+        </section>
+
+        <section id="featured-work" class="featured-work">
+            <div class="container">
+                <h2 class="section-title">أعمال مميزة</h2>
+                <div class="portfolio-grid">
+                    <div class="project-card">
+                        <img src="img/2.jpg" alt="مشروع هوية Cosmic" />
+                        <div class="project-overlay">
+                            <h3>هوية Cosmic</h3>
+                            <p>هوية تجارية</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/44.jpg" alt="مشروع تطبيق Fintech" />
+                        <div class="project-overlay">
+                            <h3>تطبيق Fintech</h3>
+                            <p>تصميم واجهات</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/55.jpg" alt="مشروع لوحة الطبيعة" />
+                        <div class="project-overlay">
+                            <h3>لوحة الطبيعة</h3>
+                            <p>رسوم توضيحية</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="view-all-btn-container">
+                    <a href="#full-portfolio" class="btn btn-secondary">عرض مزيد من الأعمال</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="img/po.jpg" alt="صورة المصمم الشخصية" />
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">عني</h2>
+                    <p>نا تنزيل خالد، Social Media Manager متخصصة في إدارة وتطوير حضور العلامات التجارية عبر منصات التواصل الاجتماعي.
+                        أعمل على بناء هوية رقمية متكاملة من خلال صناعة محتوى جذاب، واستراتيجيات مدروسة تعزّز التفاعل وتزيد من ولاء الجمهور.
+                        أمتلك خبرة في إعداد الخطط التسويقية، إدارة الحملات الإعلانية، وتحليل الأداء للوصول إلى أفضل النتائج.
+                        رسالتي هي تحويل كل تواجد رقمي إلى قصة نجاح تُعبّر عن روح العلامة التجارية وتصل إلى جمهورها بأفضل صورة.</p>
+                    <h3>مهاراتي</h3>
+                    <div class="skills-list">
+                        <span>content writing</span>
+                        <span>trend research </span>
+                        <span>canva desing</span>
+                        <span>facebook group management</span>
+                        <span>schedulling and analytics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="full-portfolio" class="featured-work">
+            <div class="container">
+                <h2 class="section-title">عرض كل الاعمال</h2>
+                <div class="portfolio-grid">
+                    <div class="project-card">
+                        <img src="img/1.jpg" alt="مشروع هوية Cosmic" />
+                        <div class="project-overlay">
+                            <h3>هوية Cosmic</h3>
+                            <p>هوية تجارية</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/22.jpg" alt="مشروع تطبيق Fintech" />
+                        <div class="project-overlay">
+                            <h3>تطبيق Fintech</h3>
+                            <p>تصميم واجهات</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="img/33.jpg" alt="مشروع لوحة الطبيعة" />
+                        <div class="project-overlay">
+                            <h3>لوحة الطبيعة</h3>
+                            <p>رسوم توضيحية</p>
+                        </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/55.jpg" alt="مشروع لوحة الطبيعة" />
+                            <div class="project-overlay">
+                                <h3>لوحة الطبيعة</h3>
+                                <p>رسوم توضيحية</p>
+                            </div>
+                        </div>
+                            <div class="project-card">
+                                <img src="img/66.jpg" alt="مشروع لوحة الطبيعة" />
+                                <div class="project-overlay">
+                                    <h3>لوحة الطبيعة</h3>
+                                    <p>رسوم توضيحية</p>
+                                </div>
+                            </div>
+                                <div class="project-card">
+                                    <img src="img/77.jpg" alt="مشروع لوحة الطبيعة" />
+                                    <div class="project-overlay">
+                                        <h3>لوحة الطبيعة</h3>
+                                        <p>رسوم توضيحية</p>
+                                    </div>
+                                </div>
+
+                                    <div class="project-card">
+                                        <img src="img/89.jpg" alt="مشروع لوحة الطبيعة" />
+                                        <div class="project-overlay">
+                                            <h3>لوحة الطبيعة</h3>
+                                            <p>رسوم توضيحية</p>
+                                        </div>
+                                    </div>
+                                        <div class="project-card">
+                                            <img src="img/99.jpg" alt="مشروع لوحة الطبيعة" />
+                                            <div class="project-overlay">
+                                                <h3>لوحة الطبيعة</h3>
+                                                <p>رسوم توضيحية</p>
+                                            </div>
+                                        </div>
+                                            <div class="project-card">
+                                                <img src="img/99.jpg" alt="مشروع لوحة الطبيعة" />
+                                                <div class="project-overlay">
+                                                    <h3>لوحة الطبيعة</h3>
+                                                    <p>رسوم توضيحية</p>
+                                                </div>
+                                            </div>
+                                                <div class="project-card">
+                                                    <img src="img/bb.jpg" alt="مشروع لوحة الطبيعة" />
+                                                    <div class="project-overlay">
+                                                        <h3>لوحة الطبيعة</h3>
+                                                        <p>رسوم توضيحية</p>
+                                                    </div>
+                                                </div>
+                                                    <div class="project-card">
+                                                        <img src="img/c.jpg" alt="مشروع لوحة الطبيعة" />
+                                                        <div class="project-overlay">
+                                                            <h3>لوحة الطبيعة</h3>
+                                                            <p>رسوم توضيحية</p>
+                                                        </div>
+                                                    </div>
+                                                        <div class="project-card">
+                                                            <img src="img/f.jpg" alt="مشروع لوحة الطبيعة" />
+                                                            <div class="project-overlay">
+                                                                <h3>لوحة الطبيعة</h3>
+                                                                <p>رسوم توضيحية</p>
+                                                            </div>
+                                                        </div>
+                                                            <div class="project-card">
+                                                                <img src="img/g.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                <div class="project-overlay">
+                                                                    <h3>لوحة الطبيعة</h3>
+                                                                    <p>رسوم توضيحية</p>
+                                                                </div>
+                                                            </div>
+                                                                <div class="project-card">
+                                                                    <img src="img/kk.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                    <div class="project-overlay">
+                                                                        <h3>لوحة الطبيعة</h3>
+                                                                        <p>رسوم توضيحية</p>
+                                                                    </div>
+                                                                </div>
+                                                                    <div class="project-card">
+                                                                        <img src="img/mm.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                        <div class="project-overlay">
+                                                                            <h3>لوحة الطبيعة</h3>
+                                                                            <p>رسوم توضيحية</p>
+                                                                        </div>
+                                                                    </div>
+                                                                        <div class="project-card">
+                                                                            <img src="img/o.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                            <div class="project-overlay">
+                                                                                <h3>لوحة الطبيعة</h3>
+                                                                                <p>رسوم توضيحية</p>
+                                                                            </div>
+                                                                        </div>
+                                                                            <div class="project-card">
+                                                                                <img src="img/p.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                                <div class="project-overlay">
+                                                                                    <h3>لوحة الطبيعة</h3>
+                                                                                    <p>رسوم توضيحية</p>
+                                                                                </div>
+                                                                            </div>
+                                                                                <div class="project-card">
+                                                                                    <img src="img/yy.jpg" alt="مشروع لوحة الطبيعة" />
+                                                                                    <div class="project-overlay">
+                                                                                        <h3>لوحة الطبيعة</h3>
+                                                                                        <p>رسوم توضيحية</p>
+                                                                          </div>
+                                                                                </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        <section id="contact" class="contact">
+            <div class="container contact-container">
+                <h2 class="section-title">تواصل معي</h2>
+                <p>هل لديك مشروع في ذهنك أو تريد فقط أن تقول مرحبًا؟ لا تتردد في إرسال رسالة لي.</p>
+                <form id="contact-form" class="contact-form">
+                    <input type="text" name="name" placeholder="اسمك" required />
+                    <input type="email" name="email" placeholder="بريدك الإلكتروني" required />
+                    <textarea name="message" rows="5" placeholder="رسالتك" required></textarea>
+                    <button type="submit" class="btn btn-primary">أرسل الرسالة</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p id="footer-year">&copy; 2024 مصمم جرافيك. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
